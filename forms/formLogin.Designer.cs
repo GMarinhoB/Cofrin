@@ -36,28 +36,28 @@
             txtLogin = new ToolStripTextBox();
             toolStripLabel2 = new ToolStripLabel();
             txtPassword = new ToolStripTextBox();
-            toolStripButton1 = new ToolStripButton();
+            btnConfirmar = new ToolStripButton();
             toolStrip1.SuspendLayout();
             SuspendLayout();
             // 
             // statusStrip1
             // 
-            statusStrip1.Location = new Point(0, 428);
+            statusStrip1.Location = new Point(0, 429);
             statusStrip1.Name = "statusStrip1";
-            statusStrip1.Size = new Size(800, 22);
+            statusStrip1.Size = new Size(420, 22);
             statusStrip1.TabIndex = 0;
             statusStrip1.Text = "statusStrip1";
             // 
             // toolStrip1
             // 
-            toolStrip1.Anchor = AnchorStyles.Top;
+            toolStrip1.Anchor = AnchorStyles.Left;
             toolStrip1.BackColor = Color.FromArgb(205, 198, 180);
             toolStrip1.Dock = DockStyle.None;
             toolStrip1.GripStyle = ToolStripGripStyle.Hidden;
-            toolStrip1.Items.AddRange(new ToolStripItem[] { toolStripLabel1, toolStripLabel4, txtLogin, toolStripLabel2, txtPassword, toolStripButton1 });
+            toolStrip1.Items.AddRange(new ToolStripItem[] { toolStripLabel1, toolStripLabel4, txtLogin, toolStripLabel2, txtPassword, btnConfirmar });
             toolStrip1.Location = new Point(0, 0);
             toolStrip1.Name = "toolStrip1";
-            toolStrip1.Size = new Size(449, 25);
+            toolStrip1.Size = new Size(418, 25);
             toolStrip1.TabIndex = 1;
             toolStrip1.Text = "toolStrip1";
             // 
@@ -96,27 +96,31 @@
             txtPassword.Name = "txtPassword";
             txtPassword.Size = new Size(150, 25);
             // 
-            // toolStripButton1
+            // btnConfirmar
             // 
-            toolStripButton1.DisplayStyle = ToolStripItemDisplayStyle.Image;
-            toolStripButton1.Image = (Image)resources.GetObject("toolStripButton1.Image");
-            toolStripButton1.ImageTransparentColor = Color.Magenta;
-            toolStripButton1.Name = "toolStripButton1";
-            toolStripButton1.Size = new Size(23, 22);
-            toolStripButton1.Text = "toolStripButton1";
-            toolStripButton1.Click += toolStripButton1_Click;
+            btnConfirmar.DisplayStyle = ToolStripItemDisplayStyle.Image;
+            btnConfirmar.Image = (Image)resources.GetObject("btnConfirmar.Image");
+            btnConfirmar.ImageTransparentColor = Color.Magenta;
+            btnConfirmar.Name = "btnConfirmar";
+            btnConfirmar.Size = new Size(23, 22);
+            btnConfirmar.Text = "toolStripButton1";
+            btnConfirmar.Click += toolStripButton1_Click;
             // 
             // formLogin
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(234, 227, 213);
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(420, 451);
             Controls.Add(toolStrip1);
             Controls.Add(statusStrip1);
             Cursor = Cursors.IBeam;
+            FormBorderStyle = FormBorderStyle.FixedSingle;
             Icon = (Icon)resources.GetObject("$this.Icon");
+            MaximizeBox = false;
+            MinimizeBox = false;
             Name = "formLogin";
+            SizeGripStyle = SizeGripStyle.Hide;
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Login";
             toolStrip1.ResumeLayout(false);
@@ -133,7 +137,7 @@
         private ToolStripTextBox txtLogin;
         private ToolStripLabel toolStripLabel2;
         private ToolStripTextBox txtPassword;
-        private ToolStripButton toolStripButton1;
+        private ToolStripButton btnConfirmar;
         private ToolStripLabel toolStripLabel4;
     }
 }

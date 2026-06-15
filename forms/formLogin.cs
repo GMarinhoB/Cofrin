@@ -1,3 +1,6 @@
+using Cofrin.forms;
+using System.Security.AccessControl;
+
 namespace Cofrin
 {
     public partial class formLogin : Form
@@ -9,7 +12,13 @@ namespace Cofrin
         }
         private void toolStripButton1_Click(object sender, EventArgs e)
         {
-            Logar.Login(txtLogin.Text!, txtPassword.Text!);
+            if(Logar.Login(txtLogin.Text!, txtPassword.Text!))
+            {
+                Hide();
+                formMainMenu formMainMenu = new formMainMenu();
+                formMainMenu.ShowDialog();
+                Close();
+            }
         }
     }
 }
